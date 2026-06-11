@@ -1,0 +1,6 @@
+@NCD_HostAddress = http://localhost:5196
+
+GET {{NCD_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
